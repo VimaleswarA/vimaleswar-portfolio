@@ -1,0 +1,578 @@
+
+@import "tailwindcss";
+
+/* =========================================
+   1. GLOBAL THEME
+========================================= */
+
+:root {
+  --background: #f8f0d5;
+  --foreground: #171717;
+  --pink: #d94368;
+  --yellow: #f4c64e;
+  --teal: #91d9cb;
+  --blue: #536dfe;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--yellow);
+  color: #171717;
+}
+
+/* =========================================
+   2. PAGE BACKGROUND
+========================================= */
+
+.portfolio-page {
+  background-color: var(--background);
+  background-image:
+    linear-gradient(rgba(40, 40, 40, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(40, 40, 40, 0.045) 1px, transparent 1px);
+  background-size: 38px 38px;
+}
+
+/* =========================================
+   3. NAVIGATION BAR
+========================================= */
+
+.site-header {
+  border-bottom: 2px solid #171717;
+}
+
+.brand {
+  white-space: nowrap;
+}
+
+.brand span {
+  color: var(--pink);
+}
+
+.nav-link {
+  position: relative;
+  color: #242424;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: var(--pink);
+}
+
+.nav-link::after {
+  position: absolute;
+  bottom: -7px;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: var(--pink);
+  content: "";
+  transition: width 0.2s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* =========================================
+   4. BUTTONS
+========================================= */
+
+.brutal-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 2px solid #171717;
+  box-shadow: 4px 4px 0 #171717;
+  font-weight: 800;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.brutal-button:hover {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 #171717;
+}
+
+.contact-button {
+  background: var(--teal);
+  color: #171717;
+}
+
+.contact-button:hover {
+  background: #6cc9b7;
+}
+
+
+/* Resume Button */
+.site-header .header-resume {
+  width: 132px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0 15px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  background: #ffffff;
+  color: #171717;
+
+  border: 2px solid #171717;
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.08);
+
+  font-size: 13px;
+  font-weight: 800;
+
+  transition: all 0.2s ease;
+}
+
+/* GitHub and LinkedIn */
+.social-button {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+  color: #171717;
+
+  border: 2px solid #171717;
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.08);
+
+  transition: all 0.2s ease;
+}
+
+/* Same hover effect for all three */
+.site-header .header-resume:hover,
+.site-header .social-button:hover {
+  background: #f4c64e !important;
+  color: #171717 !important;
+
+  transform: translateY(-2px) !important;
+  box-shadow: 3px 3px 0 #171717 !important;
+}
+
+/* =========================================
+   6. HERO SECTION
+========================================= */
+
+.hero-section {
+  isolation: isolate;
+}
+
+.hero-heading {
+  color: #171717;
+}
+
+.highlight-heading {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+}
+
+.highlight-heading::before {
+  position: absolute;
+  z-index: -1;
+  top: 7%;
+  right: -9px;
+  bottom: 1%;
+  left: -9px;
+
+  transform: rotate(-1.5deg);
+
+  border: 2px solid #171717;
+  background: var(--yellow);
+  box-shadow: 5px 5px 0 #171717;
+
+  content: "";
+}
+
+.large-button {
+  min-height: 54px;
+  padding: 14px 23px;
+  font-size: 14px;
+}
+
+/* =========================================
+   7. DECORATIVE BACKGROUND SHAPES
+========================================= */
+
+.hero-decoration {
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.decoration-one {
+  top: 8%;
+  left: -170px;
+  width: 330px;
+  height: 330px;
+  background: rgba(244, 198, 78, 0.25);
+}
+
+.decoration-two {
+  right: -180px;
+  bottom: 4%;
+  width: 350px;
+  height: 350px;
+  background: rgba(217, 67, 104, 0.12);
+}
+
+/* =========================================
+   8. HERO VISUAL CARD
+========================================= */
+
+.hero-card {
+  overflow: hidden;
+  border: 2px solid #171717;
+  background: var(--background);
+  box-shadow: 8px 8px 0 #171717;
+}
+
+.portrait-art {
+  position: relative;
+  display: flex;
+  min-height: 480px;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  background: #fff9e8;
+}
+
+.art-circle {
+  position: absolute;
+  border: 2px solid #171717;
+}
+
+.art-circle-yellow {
+  top: -70px;
+  left: -60px;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: var(--yellow);
+}
+
+.art-circle-pink {
+  right: -75px;
+  bottom: -110px;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: var(--pink);
+}
+
+.art-circle-teal {
+  bottom: -160px;
+  left: 30px;
+  width: 310px;
+  height: 310px;
+  border-radius: 50%;
+  background: var(--teal);
+}
+
+.art-grid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.18;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.3) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.3) 1px, transparent 1px);
+  background-size: 25px 25px;
+}
+
+.art-top-label {
+  position: absolute;
+  z-index: 2;
+  top: 25px;
+  left: 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  border: 2px solid #171717;
+  background: white;
+  padding: 9px 12px;
+
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.art-center {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  width: 240px;
+  height: 240px;
+
+  transform: rotate(-5deg);
+
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  border: 3px solid #171717;
+  border-radius: 48% 52% 45% 55%;
+  background: var(--background);
+  box-shadow: 9px 9px 0 #171717;
+}
+
+.art-symbol {
+  font-size: 62px;
+  font-weight: 950;
+  letter-spacing: -5px;
+}
+
+.art-plus {
+  color: var(--pink);
+  font-size: 45px;
+  font-weight: 900;
+}
+
+.art-caption {
+  position: absolute;
+  z-index: 3;
+  bottom: 28px;
+  left: 28px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  font-size: 14px;
+}
+
+.art-caption strong {
+  font-size: 20px;
+}
+
+/* =========================================
+   9. FLOATING LABELS
+========================================= */
+
+.floating-tag {
+  position: absolute;
+  z-index: 4;
+
+  border: 2px solid #171717;
+  padding: 10px 16px;
+  box-shadow: 3px 3px 0 #171717;
+
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.floating-tag-one {
+  top: 28%;
+  right: 10%;
+  transform: rotate(8deg);
+  background: var(--teal);
+}
+
+.floating-tag-two {
+  top: 57%;
+  left: 5%;
+  transform: rotate(-9deg);
+  background: var(--yellow);
+}
+
+.floating-tag-three {
+  right: 7%;
+  bottom: 12%;
+  transform: rotate(-5deg);
+  background: white;
+}
+
+.art-star {
+  position: absolute;
+  z-index: 4;
+  top: 17%;
+  right: 28%;
+  color: var(--pink);
+  font-size: 45px;
+}
+
+/* =========================================
+   10. HERO CARD FOOTER
+========================================= */
+
+.hero-card-footer {
+  display: flex;
+  min-height: 55px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  border-top: 2px solid #171717;
+  padding: 12px 18px;
+
+  font-size: 13px;
+}
+
+.hero-card-footer span {
+  color: #55504a;
+  text-align: right;
+}
+
+/* =========================================
+   11. FEATURE CHIPS
+========================================= */
+
+.feature-chip {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid #171717;
+  padding: 8px 5px;
+  box-shadow: 3px 3px 0 #171717;
+
+  font-size: 11px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.chip-pink {
+  background: var(--pink);
+  color: white;
+}
+
+.chip-teal {
+  background: var(--teal);
+}
+
+.chip-yellow {
+  background: var(--yellow);
+}
+
+/* =========================================
+   12. TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1023px) {
+  .hero-section {
+    min-height: auto;
+  }
+
+  .portrait-art {
+    min-height: 430px;
+  }
+}
+
+/* =========================================
+   13. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 640px) {
+  .site-header > div {
+    min-height: 66px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .brand {
+    font-size: 19px;
+  }
+
+  .site-header .brutal-button {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+
+  .header-resume {
+    height: 40px;
+    min-height: 40px;
+  }
+
+  .social-button {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+  }
+
+  .social-button svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .hero-section {
+    padding-top: 50px;
+    padding-bottom: 65px;
+  }
+
+  .hero-heading {
+    font-size: clamp(48px, 12vw, 68px);
+  }
+
+  .portrait-art {
+    min-height: 350px;
+  }
+
+  .art-center {
+    width: 190px;
+    height: 190px;
+  }
+
+  .art-symbol {
+    font-size: 48px;
+  }
+
+  .art-caption strong {
+    font-size: 17px;
+  }
+
+  .feature-chip {
+    font-size: 9px;
+  }
+}
+
+/* =========================================
+   14. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
