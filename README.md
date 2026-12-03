@@ -61,38 +61,6 @@ vimaleswar-portfolio/
 └── README.md
 ```
 
-## Getting Started
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/VimaleswarA/vimaleswar-portfolio.git
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd vimaleswar-portfolio
-```
-
-### 3. Install dependencies
-
-```bash
-npm install
-```
-
-### 4. Start the development server
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-The website automatically updates when you modify the source files.
-
-Press `Ctrl + C` in the terminal to stop the development server.
-
 ## Making Changes
 
 The main files to edit are:
@@ -120,7 +88,7 @@ npm run build
 
 If the build completes successfully, the project is ready for deployment.
 
-## Version Control — Git and GitHub
+## Version Control - Git and GitHub
 
 The project uses Git for version control and GitHub for storing the source code.
 
@@ -172,7 +140,7 @@ portfolio-v1
 
 This tag represents the original portfolio hero design and can be used as a reference for the earlier version.
 
-## Deployment — Vercel
+## Deployment - Vercel
 
 The portfolio is hosted on Vercel.
 
@@ -279,37 +247,6 @@ You can also use VS Code Source Control for the Git operations.
 | `vercel deploy` | Create a deployment |
 | `vercel --prod` | Deploy to production |
 
-## Troubleshooting
-
-### 1. Build errors
-
-```bash
-npm run build
-```
-
-Check the terminal output and resolve any TypeScript or compilation errors.
-
-### 2. Development server is already running
-
-Stop the existing server with `Ctrl + C` before starting it again.
-
-### 3. Vercel login issues
-
-```bash
-vercel login
-```
-
-Complete the browser authentication process.
-
-### 4. Production website not showing recent changes
-
-Run:
-
-```bash
-vercel --prod
-```
-
-Wait for deployment to complete and refresh the website.
 
 ---
 
