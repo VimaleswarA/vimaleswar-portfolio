@@ -1,5 +1,5 @@
 
-# Vimaleswar A. — Personal Portfolio
+# Vimaleswar A - Personal Portfolio
 
 A personal portfolio website showcasing my work, research, projects, technical skills, and experience in Generative AI, Machine Learning, NLP, and Full-Stack Development.
 
@@ -11,7 +11,7 @@ A personal portfolio website showcasing my work, research, projects, technical s
 ## Tech Stack
 
 - **Framework:** Next.js
-- **Language:** TypeScript / TSX
+- **Language:** TypeScript
 - **Styling:** Tailwind CSS and custom CSS
 - **Animations:** Framer Motion
 - **Icons:** Lucide React and React Icons
